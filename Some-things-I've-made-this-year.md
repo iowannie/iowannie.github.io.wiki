@@ -1,4 +1,6 @@
-Do you remember the things we used to make?  We built models and kits, including a robot that pooped colored blocks!
+Do you remember the things we used to make?  
+We built models and kits, including a robot that pooped colored blocks!
+- we played with the coding mouse
 - we played lots of card games
 - and we played Chutes and Ladders and Sorry
 - I hope you still play them with Henry and Mommy and Daddy
