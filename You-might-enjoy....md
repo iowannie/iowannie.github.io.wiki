@@ -2,7 +2,7 @@ There are a bunch of kits, games, and projects upstairs in the room where I used
 
 I stacked them by the door the last time I was there, so maybe they are still there.
 
-Ask you Mommy before you start going through them, as there are a lot of pieces and parts
+Ask your Mommy before you start going through them, as there are a lot of pieces and parts
 - it wouldn't be good to lose any of them
 - so you will need to keep them together
 
