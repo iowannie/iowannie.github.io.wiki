@@ -2,10 +2,6 @@ Do you remember the things we used to make?
 We built models and kits, including a robot that pooped colored blocks!
 - we played with the coding mouse
 - we played lots of card games
-- and we played Chutes and Ladders and Sorry
-- I hope you still play them with Henry and Mommy and Daddy
-   - there is a game upstairs called "Ticket to Ride" that I think you would like!
-   - my friends played it and said it was a lot of fun.
 
 Anyway, I have been learning to make prints with paint and leaves and paper.
 ![890F6C64-0B8E-4873-BED6-96B60080E840_1_105_c](https://github.com/user-attachments/assets/bb08d457-5321-4cd9-9d8b-09e59815a805)
