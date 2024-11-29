@@ -19,3 +19,8 @@ even when they take naps.
 
 ![19E6DE50-7852-496D-AD20-10550D0066F2_1_105_c](https://github.com/user-attachments/assets/34df61be-91b5-4ecf-be9b-4b9d3b040c7b)
 
+They remind me of you and Henry because they love to play together.
+
+But then Harvey wants to keep playing, and Maynard wants to do something else, like take a nap.
+
+And Maynard looks at me and says "Make him stop!!!!"  But they are still best friends.
