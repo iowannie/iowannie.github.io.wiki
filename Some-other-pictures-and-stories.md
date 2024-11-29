@@ -9,6 +9,7 @@ And when we went to Boston for work a couple weeks ago, I looked out my hotel wi
 
 ![7E9EDD6B-2F80-4659-8024-A21BF70F9776_1_201_a](https://github.com/user-attachments/assets/bac220d5-375a-464d-a282-b15981438991)
 
+---
 
 Now that you are 8, you are probably interested in other things than unicorns.
 - I would like to know what they are (and what Henry likes, too)
@@ -18,6 +19,8 @@ Now that you are 8, you are probably interested in other things than unicorns.
 I'm sending you the conch shell because I told you I would, when we used to watch Moana together
 - and now you can watch Moana 2
 - and know what a conch shell feels like
+
+---
 
 Here's a pictures of me from my birthday this summer
 
