@@ -1,8 +1,8 @@
 Look to the right, Charlotte, and you will see a list of pages with pictures for you!
 
-You can just click on whichever page you want to look at.
+Click on the titles in blue print to go to different pages.
 
-(Look for the picture of the building with the unicorn - and read what is below that picture, please!)
+(Look for the picture of the building with the unicorn 🦄 standing in the window 👉🏻  and read what is below that picture, please!)
 
 I hope you enjoy them all.
 
