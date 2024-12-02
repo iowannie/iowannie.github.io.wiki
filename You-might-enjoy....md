@@ -10,10 +10,10 @@ Ask your Mommy before you start going through them, as there are a lot of pieces
 
 Here are links to some of what's there, if you want a reminder:
 
-Snap Circuits - we made circuits that ran fans and played music
+Snap Circuits - we made circuits that powered fans and played music
 https://shop.elenco.com/consumers/snap-circuits-classic.html
 
-Turing Tumble - the white board with all the marbles that ran in patterns
+Turing Tumble - the white board with all the marbles that run in patterns
 https://store.upperstory.com/products/turing-tumble
 
 I think there are a couple Kiwi crates, but I don't know what's in them
