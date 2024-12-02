@@ -2,7 +2,7 @@ The biggest thing in your box, I forgot to take a photo of!
 - it's a conch shell, like Moana used
 - but it hasn't been drilled out to use as a "horn"
 
-I bought it when you Mommy was little (because I had always wanted one)
+I bought it when your Mommy was little (because I had always wanted one)
 
 And now you have one, hooray!!!
 
