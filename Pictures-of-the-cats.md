@@ -7,9 +7,11 @@ The oldest cat is named Toothless
 
 The next two are Bug and George
 - they are sister and brother
-- and they are almost 6
+- and they are almost 7
 - Bug only has one eye that works well
    - but she is still good at jumping and hunting
+   - she is really furry, so she gets shaved twice a year
+   - and she gets a mane and a tufted tail, like a lion (you can still see them, if you look carefully)
 
 ![C8F8DCA5-8FFA-4339-9DE2-FB2527EA0016_1_105_c](https://github.com/user-attachments/assets/e3673ee0-2ab1-4edf-b02e-a10f2b44b734)
 
